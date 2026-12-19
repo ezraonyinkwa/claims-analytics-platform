@@ -1,0 +1,19 @@
+
+version: 2
+
+sources:
+  - name: raw
+    database: claim-analytics-platform
+    schema: raw
+
+    tables:
+      - name: claim_decision
+      - name: claim_lines
+      - name: claims
+      - name: contributions
+      - name: facilities
+      - name: patients
+      - name: payments
+      - name: tariffs
+      - name: visit_diagnosis
+      - name: visits
