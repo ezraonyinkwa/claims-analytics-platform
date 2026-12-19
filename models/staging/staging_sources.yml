@@ -2,7 +2,7 @@
 version: 2
 
 sources:
-  - name: raw
+  - name: bigquery_source
     database: claim-analytics-platform
     schema: raw
 
