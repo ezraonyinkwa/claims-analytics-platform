@@ -1,0 +1,79 @@
+
+
+version: 2
+models:
+  - name: stg_claims
+    description: "Cleaned and standardized claims data."
+    columns:
+      - name: claim_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: stg_claim_lines
+    description: "cleaned and standardized claims_lines data"
+    columns:
+      - name: claim_id
+  
+  - name: stg_claim_decision
+    description: "cleaned and standardized claim_decision data"
+    columns:
+      - name: claim_id
+
+  - name  : stg_contirbutions  
+    description: "cleaned and standardized contributions data"
+    columns:
+      - name: member_id
+        data_tests:
+         - not_null
+         - unique
+
+  - name: stg_payments
+    description: "cleaned and standardized payments data"
+    columns:
+      - name: payment_id
+        data_tests:
+        - not_null
+        - unique
+
+  - name: stg_tariffs
+    description: "cleaned and standardized tariffs data"
+    columns:
+      - name: service_code
+        data_tests:
+        - not_null
+        
+  - name: stg_facilities
+    description: "cleaned and standardized fascilities data"
+    columns:
+      - name: facility_id
+        data_tests:
+        - not_null
+        - unique
+  - name: stg_patients
+    description: "cleaned and standardized patients data"
+    columns:
+      - name: member_id
+        data_tests:
+           - not_null
+           - unique
+  
+  - name: stg_visit_diagnosis
+    description: "cleaned and standardized visit_diagnosis data"
+    columns:
+      - name: visit_id
+        data_tests:
+          - not_null
+          - unique
+  - name: stg_visits
+    description: "cleaned and standardized visits data"
+    columns:
+      - name: visit_id
+            
+            
+        
+        
+                
+         
+           
+      
